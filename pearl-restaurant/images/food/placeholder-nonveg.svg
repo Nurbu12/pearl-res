@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Chef's Special">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8F5EE"/>
+      <stop offset="100%" stop-color="#EAE2D3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="544" rx="14" fill="none" stroke="#A68449" stroke-width="1.5" stroke-opacity="0.45"/>
+  <circle cx="400" cy="245" r="46" fill="none" stroke="#A68449" stroke-width="2" stroke-opacity="0.6"/>
+  <circle cx="400" cy="245" r="18" fill="#A68449" fill-opacity="0.22"/>
+  <text x="400" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#2A2622" letter-spacing="1">Chef's Special</text>
+  <text x="400" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#6B6257">Add real photo in images/food/</text>
+</svg>
